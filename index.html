@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Casa Makech - Restaurante de Fusión | Tizimín, Yucatán</title>
+    <meta name="description" content="Casa Makech en Tizimín, Yucatán. Restaurante de fusión que combina cocina local yucateca e internacional en un ambiente artístico único.">
+    <meta name="keywords" content="restaurante, Tizimín, Yucatán, cocina fusión, gastronomía yucateca, Casa Makech">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Casa Makech - Restaurante de Fusión | Tizimín, Yucatán">
+    <meta property="og:description" content="Experiencia gastronómica única que fusiona lo mejor de la cocina local e internacional">
+    <meta property="og:image" content="https://ejemplo.com/casa-makech-og-image.jpg">
+    <meta property="og:url" content="https://ejemplo.com/casa-makech">
+    <meta property="og:type" content="restaurant">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/log.png">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+    <body>
+    <!-- NAVEGACIÓN -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-img"></div>
+                <span class="logo-text">Casa Makech</span>
+            </a>
+            
+            <ul class="nav-menu">
+                <li><button class="nav-link active" onclick="scrollToSection('home')">Inicio</button></li>
+                <li><button class="nav-link" onclick="scrollToSection('about')">Nosotros</button></li>
+                <li><button class="nav-link" onclick="scrollToSection('menu')">Menú</button></li>
+                <li><button class="nav-link" onclick="scrollToSection('gallery')">Galería</button></li>
+                <li><button class="nav-link" onclick="scrollToSection('testimonials')">Reseñas</button></li>
+                <li><button class="nav-link" onclick="scrollToSection('contact')">Contacto</button></li>
+            </ul>
+            
+            <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+            
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-subtitle">Tradición & Modernidad</div>
+            <h1>Casa Makech</h1>
+            <p>Una experiencia gastronómica única en el corazón de Tizimín, donde la tradición yucateca se fusiona con sabores internacionales en un ambiente artístico incomparable.</p>
+            <div class="hero-buttons">
+                <button class="btn" onclick="scrollToSection('menu')">
+                    <span>✨</span>
+                    Ver Menú
+                </button>
+                <button class="btn btn-outline" onclick="scrollToSection('contact')">
+                    <span>📞</span>
+                    Reservar Mesa
+                </button>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div>Descubre más</div>
+            <div style="font-size: 1.5rem; margin-top: 0.5rem;">↓</div>
+        </div>
+    </section>
+
+    <!-- SOBRE NOSOTROS CON IMAGEN EDITABLE -->
+    <section id="about" class="about section-padding section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text fade-in-left">
+                    <h2>Nuestra Historia</h2>
+                    <p>En Casa Makech, celebramos la rica herencia culinaria de Yucatán mientras exploramos nuevos horizontes gastronómicos. Nuestro nombre rinde homenaje al escarabajo makech, símbolo de amor eterno en la cultura maya.</p>
+                    <p>Desde 2020, hemos sido el refugio gastronómico favorito de Tizimín, ofreciendo una fusión única entre los sabores tradicionales de la península y técnicas culinarias internacionales, todo en un ambiente artístico que refleja la vibrante cultura local.</p>
+                    <p>Cada plato cuenta una historia, cada ingrediente tiene un propósito, y cada visita es una experiencia memorable que despierta todos los sentidos.</p>
+                    <button class="btn btn-ghost mt-2" onclick="scrollToSection('menu')">
+                        <span>🍽️</span>
+                        <span class="texto-platos">Conoce Nuestros Platos</span>
+                    </button>
+                </div>
+                <div class="about-image fade-in-right">
+                    <div class="about-overlay">
+                        <h4>Interior Artístico</h4>
+                        <p>Ambiente único que combina tradición maya con elegancia contemporánea</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENÚ DESTACADO -->
+    <section id="menu" class="menu section-padding section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Menú Destacado</h2>
+                <p>Descubre nuestras creaciones más populares, donde cada plato es una obra de arte culinaria</p>
+            </div>
+            
+            <div class="menu-grid stagger-animation">
+                <div class="menu-item glass-card">
+                    <h3>Filete Makech</h3>
+                    <p>Exquisito corte de res marinado en recado rojo yucateco, acompañado de verduras asadas y puré de camote con chile habanero. Una fusión perfecta entre tradición y modernidad.</p>
+                    <div class="price">$450 MXN</div>
+                </div>
+                
+                <div class="menu-item glass-card">
+                    <h3>Sopa de Lima Gourmet</h3>
+                    <p>Nuestra interpretación moderna del clásico yucateco, con pollo orgánico, lima agria fresca, crujientes de tortilla artesanal y un toque de hierba santa.</p>
+                    <div class="price">$180 MXN</div>
+                </div>
+                
+                <div class="menu-item glass-card">
+                    <h3>Ceviche Maya</h3>
+                    <p>Pescado fresco del día marinado en cítricos locales, chile xcatic, cebolla morada y un toque de sal de Celestún. Servido con tostadas de maíz criollo.</p>
+                    <div class="price">$220 MXN</div>
+                </div>
+                
+                <div class="menu-item glass-card">
+                    <h3>Cochinita Contemporánea</h3>
+                    <p>Cerdo achiote cocinado lentamente por 12 horas, servido en pan brioche artesanal con cebolla encurtida y salsa de habanero suave.</p>
+                    <div class="price">$280 MXN</div>
+                </div>
+                
+                <div class="menu-item glass-card">
+                    <h3>Pulpo al Recado Negro</h3>
+                    <p>Tentáculos de pulpo a la plancha bañados en recado negro, sobre cama de quinoa y vegetales de temporada. Un platillo que sorprende al paladar.</p>
+                    <div class="price">$380 MXN</div>
+                </div>
+                
+                <div class="menu-item glass-card">
+                    <h3>Marquesitas Gourmet</h3>
+                    <p>Nuestro postre estrella: crujiente oblea rellena de queso de bola, cajeta de coco local y helado de vainilla de Madagascar. Irresistible.</p>
+                    <div class="price">$120 MXN</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERÍA CON IMÁGENES REALES -->
+    <section id="gallery" class="gallery section-padding section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Galería</h2>
+                <p>Descubre el ambiente único de Casa Makech y nuestras creaciones culinarias</p>
+            </div>
+            
+            <div class="gallery-grid stagger-animation">
+                <div class="gallery-item" onclick="openLightbox(0)">
+                    <div class="gallery-bg"></div>
+                    <div class="gallery-content">
+                        <h4>Platillo Gourmet</h4>
+                        <p>Arte culinario en cada presentación</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox(1)">
+                    <div class="gallery-bg"></div>
+                    <div class="gallery-content">
+                        <h4>Ambiente Elegante</h4>
+                        <p>Decoración maya contemporánea</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox(2)">
+                    <div class="gallery-bg"></div>
+                    <div class="gallery-content">
+                        <h4>Terraza Exclusiva</h4>
+                        <p>Vista al jardín tropical</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox(3)">
+                    <div class="gallery-bg"></div>
+                    <div class="gallery-content">
+                        <h4>Detalles Artísticos</h4>
+                        <p>Cultura local viva</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox(4)">
+                    <div class="gallery-bg"></div>
+                    <div class="gallery-content">
+                        <h4>Cocina Abierta</h4>
+                        <p>Espectáculo culinario</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox(5)">
+                    <div class="gallery-bg"></div>
+                    <div class="gallery-content">
+                        <h4>Mesa Especial</h4>
+                        <p>Momentos únicos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonials" class="testimonials section-padding section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Lo que Dicen Nuestros Clientes</h2>
+                <p>La satisfacción de nuestros comensales es nuestro mayor orgullo</p>
+            </div>
+            
+            <div class="testimonials-grid stagger-animation">
+                <div class="testimonial glass-card">
+                    <div class="stars">
+                        <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                    </div>
+                    <p>Nos encantó el sabor y la atención , súper recomendable!!’</p>
+                    <div class="testimonial-author">- Alba de Villanueva</div>
+                </div>
+                
+                <div class="testimonial glass-card">
+                    <div class="stars">
+                        <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                    </div>
+                    <p>Apreciamos la atención cálida, amable y familiar de su personal especialmente de Eduardo! recomendamos la bebida limonada de bugambilia muy refrescante! los platillos deliciosos y un buen ambiente!</p>
+                    <div class="testimonial-author">- Saydi Yam</div>
+                </div>
+                
+                <div class="testimonial glass-card">
+                    <div class="stars">
+                        <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                    </div>
+                    <p>Atención de 1era clase, ambiente de lujo, comida deliciosa. Espero pronto regresar</p>
+                    <div class="testimonial-author">- Carlos Baquedano Villegas</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contact" class="contact section-padding section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Ubicación y Contacto</h2>
+                <p>Visítanos en el corazón de Tizimín o contáctanos para reservaciones</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info fade-in-left">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Dirección</h3>
+                            <p>Calle 54 x 55 y 57, Centro<br>Tizimín, Yucatán, México</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div class="contact-details">
+                            <h3>Teléfono</h3>
+                            <p><a href="tel:+529861234567">+52 (986) 113-7131</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:contacto@casamakech.com?subject=Reservación&body=Hola, me gustaría hacer una reservación...">casamakechtizimin20@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <div class="contact-details">
+                            <h3>Horarios</h3>
+                            <p>Lun-Jue: 8:00 AM - 12:00 AM<br>
+                            Vie-Sab: 8:00 AM - 1:00 AM<br>Dom: 8:00 AM - 12:00 AM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/CasaMakechTizimin" class="social-link" target="_blank" title="Facebook">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/casamakech" class="social-link" target="_blank" title="Instagram">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/529861137131" class="social-link" target="_blank" title="WhatsApp">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.890-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.087z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="map-container fade-in-right">
+                    <div class="map-placeholder">
+                        Mapa de Google Maps
+                        <div style="font-size: 1rem; margin-top: 1rem; opacity: 0.8;">
+                            📍 Tizimín, Yucatán, México
+                        </div>
+                        <small style="margin-top: 1rem; display: block; opacity: 0.6;">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.220574867861!2d-88.1551498249652!3d21.143618480534627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f522b88ee7238b5%3A0x4923447eb2b4753d!2sCasa%20Makech!5e0!3m2!1ses-419!2smx!4v1754709804213!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <p>&copy; 2025 Casa Makech. Todos los derechos reservados.</p>
+                    <p style="font-size: 0.9rem; margin-top: 0.5rem;">
+                        ✨ Creando experiencias gastronómicas únicas
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Aviso de Privacidad</a>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODAL -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeLightbox()">×</button>
+            <img class="lightbox-image" id="lightboxImage" src="" alt="">
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+    </body>
+</html>    
